@@ -59,7 +59,6 @@ $ cd ../
 ____
 Versions utilisés:
 * Open5GS : v2.2.0
-* UERANSIM : v1.0.9
 
 **Attention :** Les versions utilisés sont assurés de fonctionner, de ce fait, il est fort probable, mais pas assuré, que les versions postérieures marchent aussi.
 ____
