@@ -60,5 +60,7 @@ ____
 Versions utilisés:
 * Open5GS : v2.2.0
 
+Pour changer la version du répertoire git téléchargé: `git checkout <version desirée>`
+
 **Attention :** Les versions utilisés sont assurés de fonctionner, de ce fait, il est fort probable, mais pas assuré, que les versions postérieures marchent aussi.
 ____
