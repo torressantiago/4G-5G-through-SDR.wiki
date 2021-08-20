@@ -5,5 +5,5 @@ Ce projet a pour but de montrer les différentes façons d'implémenter un rése
 * 4G LTE : OpenAir Interface LTE ([Installation](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Installation-de-OpenAir-Interface-5G)/Implémentation)
 * 4G LTE : srsRAN ([Installation](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Installation-de-srsRAN)/Implémentation)
 * 5G NSA : OpenAir Interface LTE/5G ([Installation](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Installation-de-OpenAir-Interface-5G)/Implémentation)
-* 5G SA (Accès radio émulé): open5gs + UERANSIM ([Installation](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Installation-Open5GS)/Implémentation)
+* 5G SA (Accès radio émulé): Open5GS + UERANSIM ([Installation](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Installation-Open5GS)/Implémentation)
 * 5G SA (Accès radio émulé): OpenAir Interface 5G NR ([Installation](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Installation-de-OpenAir-Interface-5G)/Implémentation)
