@@ -15,5 +15,5 @@ cmake ../
 make
 make test
 sudo make install
-sudo srsran_install_configs.sh user
+sudo srsran_install_configs.sh service
 ```
