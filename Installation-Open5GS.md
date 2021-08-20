@@ -1,4 +1,4 @@
-# Installation de mongodb
+### Installation de mongodb
 ____
 *mongodb* est la base de données utilisée par Open5GS pour enregistrer les donnés de chaque utilisateur. Pour l'installer :
 ```bash
@@ -9,7 +9,7 @@ $ sudo systemctl start mongodb
 $ sudo systemctl enable mongodb
 
 ```
-# Création de l'application web qui permet de gérer mongodb
+### Création de l'application web qui permet de gérer mongodb
 Installation de nodejs : 
 ```bash
 $ sudo apt install curl
@@ -28,7 +28,7 @@ Le serveur local qui lance l'application web est par défaut sous `http://127.0.
 > user : admin
 >
 > password : 1423
-# Installation d'Open5GS
+### Installation d'Open5GS
 ____
 Installation du logiciel prérequis:
 ```bash
