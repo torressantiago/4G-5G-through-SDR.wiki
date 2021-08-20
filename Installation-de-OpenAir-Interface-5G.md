@@ -23,3 +23,13 @@ $ source oaienv
 $ cd cmake_targets/
 $ ./build_oai -I -w USRP --gNB
 ```
+
+____
+Versions utilisés:
+* Open5GS : develop
+
+Pour changer la version du répertoire git téléchargé: `git checkout <version desirée>`
+
+**Attention :** Au moment de rédaction de cette documentation, la seule version du répertoire qui implémente la 5G avec le moindre de bugs est la version *develop*. Il est possible qu’éventuellement un *merge* avec le *master* soit fait. 
+____
+
