@@ -221,3 +221,5 @@ nice -20 sudo -E ./lte-softmodem -O ../../../ci-scripts/conf_files/enb.band7.tm1
 Après avoir insérer votre carte sim, ajoutez l’APN adéquat dans les paramètres du téléphone.
 Faites une recherche de réseaux mobiles et découvrez votre eNB.
 Vous pouvez vérifier la connexion de l'UE au eNodeB en regardant les trames s1ap sur wireshark du côté du EPC.
+
+# TODO: Fix if key is not updated
