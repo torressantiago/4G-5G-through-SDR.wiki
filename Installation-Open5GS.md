@@ -24,7 +24,7 @@ $ npm ci --no-optional
 $ npm run dev
 ```
 
-Le serveur local qui lance l'application web est par défaut sous: `http://127.0.0.1:3000` où : 
+Le serveur local qui lance l'application web est par défaut sous `http://127.0.0.1:3000` où : 
 > user : admin
 >
 > password : 1423
