@@ -114,5 +114,5 @@ Avant d’exécuter eNB et gNB, il est important d'assurer que les différents a
 ```bash
 # gNB
 ~/openairinterface5g/cmake_targets/ran_build/build$ sudo ./nr-softmodem -O \
-~/openairinterface5g/ci-scripts/conf_files/gnb.band78.tm1.fr1.106PRB.usrpb210.conf  -E
+~/openairinterface5g/ci-scripts/conf_files/gnb.band78.tm1.fr1.106PRB.usrpb210.conf -E
 ```
