@@ -30,6 +30,9 @@ Ce tutoriel est une continuation du tutoriel [Implémentation de OpenAir Interfa
 
 Pour interagir avec le réseau de cœur, le gNB utilise l'interface x2 pour passer toutes les trames vers un eNB qui peut échanger sans problèmes de compatibilité avec l'EPC. Cette configuration permet de déployer rapidement un réseau 5G sans avoir à investir sur beaucoup d'infrastructure. Cependant, il faut garder en tête qu'il ne s'agit pas d'un réseau 5G proprement parlant. De ce fait, il est possible de recycler le réseau 4G implémenté dans [Implémentation de OpenAir Interface 4G](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Impl%C3%A9mentation-de-OpenAir-Interface-4G) puis rajouter la configuration et exécution du gNB. 
 
+Voici une illustration de comment interagissent les différents blocs du réseau.
+[5G NSA](https://gitlab.eurecom.fr/oai/openairinterface5g/-/raw/develop/doc/testing_gnb_w_cots_ue_resources/attach_signaling_scheme.jpg)
+
 # 1. Reconfiguration du eNB
 Pour que l'eNB commence à écouter pour une connexion x2, il faut éditer à nouveau sa configuration. 
 
