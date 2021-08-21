@@ -105,6 +105,8 @@ NETWORK_INTERFACES :
 # 3. Éxecution et connexion physique
 Avant d’exécuter eNB et gNB, il est important d'assurer que les différents appareils nécessaires sont connectés aux différents PC's. Dû à des questions de support, le gNB fonctionne qu'avec les USRP B210 et X310, néanmoins, il est toujours possible d'utiliser l'USRP B200 pour le eNB. Connectez les respectifs USRP au port USB 3 de l'ordinateur puis exécutez l'eNB et gNB. 
 
+_Rappel :_ Pour une exécution correcte de la partie radio, il est impératif de redéployer le réseau de cœur. 
+
 ```bash
 # eNB
 ~/openairinterface5g/cmake_targets/ran_build/build$ sudo ./lte-softmodem -O \
@@ -116,3 +118,11 @@ Avant d’exécuter eNB et gNB, il est important d'assurer que les différents a
 ~/openairinterface5g/cmake_targets/ran_build/build$ sudo ./nr-softmodem -O \
 ~/openairinterface5g/ci-scripts/conf_files/gnb.band78.tm1.fr1.106PRB.usrpb210.conf -E
 ```
+
+Une fois déployés réseau de cœur et réseau d'accès, l'UE devrait se connecter de la même façon que pour la partie 4G. 
+
+____
+_Bugs connus :_
+- Le samsung A42 pose des problèmes au moment de s’authentifier envers le MME.
+- Le stdout du eNB peut montrer des erreurs qui ne sont pas forcement présentes dans la connexion. 
+____
