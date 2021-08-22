@@ -29,7 +29,7 @@ Cette note d'application a pour but de monter le fonctionnement d'Open5GS et ces
       | |IMSI-001010000000000--------------------------------------------------------|---------------------------|-----------------   Internet    |                
       | +--------------------+ |    |                        |                                                   |                |               |                
       |                        |    |                        |                                                   |                +-------|-------+                
-      | +--------------------+ |    | if=uesimtun3/10.47.0.2 |    if=ogstun/10.47.0.1           DNN-ims          |DN=10.47.0.0/16         |                        
+      | +--------------------+ |    | if=uesimtun3/10.47.0.2 |    if=ogstun/10.47.0.1           DNN=ims          |DN=10.47.0.0/16         |                        
       | |IMSI-001010000000003------------------------------------------------------------------------------------|------------------------|                        
       | +--------------------+ |    |                        |                                                                                                     
       |                        |    |                        |                                                                                                     
@@ -363,5 +363,12 @@ listening on ogstun, link-type RAW (Raw IP), capture size 262144 bytes
 Il est aussi possible de récupérer de sites webs.
 - Sur la VM5 (UE0).
 ```bash
-
+sh nr-binder 10.45.0.2 curl google.com
 ```
+- Exécutez à nouveau tcpdump sur la VM2  (U-Plane1).
+```bash
+tcpdump -i ogstun -n
+```
+____
+**Exercice :**
+Ajoutez un nouveau DNN auquel des nouvelles UE puissent se connecter. Les UE doivent utiliser ogstun avec l'adresse IP 10.46.0.1 sur le DN 10.46.0.0/16.
