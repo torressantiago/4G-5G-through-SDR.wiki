@@ -3,9 +3,32 @@ Cette note d'application vous aidera à comprendre comment déployer le réseau 
 À la fin de ce tutoriel, vous devriez avoir un testbench complet avec les fonctionnalités traditionnellement présentes sur un réseau OAI. 
 
 # 1. Le réseau
-(Image)
+                                                                 +------------+                             
+                                                                 |  OAI  NRF  |                             
+    demo-oai                                                     +------+-----+                             
+    ip-range : 192.168.70.128/26                                        |Nnrf                               
+    ------------+--------------------+--------------+-----------------+-+-------+---------+--------------   
+                |                    |              |Namf             |Nsmf     |         |                 
+                |                    |       +------|-----+    +------+-----+   |         |                 
+                |                    |       |  OAI  AMF  |    |  OAI  SMF  |   |         |Créé pour la démo
+                |                    |       +-----+---+--+    +------+-----+   |  +------+-----+           
+                |             +------+-----+       |   |              |         |  | OAI EXT-DN |           
+                |             |MySQL Serve +-------+   |              |N4       |  +------------+           
+         +------+-----+       +------------+           | STCP  +------+-----+   |                           
+         |   gnbsim   +--------------------------------+       |OAIUPF/SPGWU+---+                           
+         +------+-----+          N2                            +------+-----+                               
+                |                                                     |N3                                   
+                +-----------------------------------------------------+                                     
+                                                                                                            
+  
 
-**Remarque : **Cette configuration, étant donné que la partie radio est simulée, peut se faire sur un seul ordinateur ou même une VM.
+**Remarque :** Cette configuration, étant donné que la partie radio est simulée, peut se faire sur un seul ordinateur ou même une VM.
+
+**Rappel :**
+- **AMF :** Pour la 5G, les fonctionnalités du MME sont décomposées en deux, AMF et SMF. La fonction 5G Core Access and Mobility Management (AMF) reçoit toutes les informations relatives à la connexion et à la session de l’équipement utilisateur (UE) mais n’est responsable que des tâches de gestion de la connexion et de la mobilité.
+- **SMF :** La SMF s'occupe alors de la gestion de la session.
+- **UPF :** L'UPF est responsable du routage et de l’envoi de paquets. En plus, il s'occupe de l’inspection des paquets, de la gestion de QoS et de la session PDU externe pour l’interconnexion du réseau de données (DN), dans l’architecture 5G.
+- **NRF :** Le rôle du NRF est de fournir un contrôle des fonctions virtuelles (NF) et des services proposés par les fonctions virtuelles. 
 
 # 2. Pre-configuration
 ## Assurer la connectivité de bout en bout
