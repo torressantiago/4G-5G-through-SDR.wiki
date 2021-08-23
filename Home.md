@@ -9,4 +9,4 @@ Ce projet a pour but de montrer les différentes façons d'implémenter un rése
 * 5G SA (Accès radio émulé): OpenAir Interface 5G NR ([Installation](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Installation-de-openairinterface-5G-SA)/[Implémentation](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Impl%C3%A9mentation-de-5G-SA-avec-OpenAir-Interface))
 
 # Tutoriels
-* Configuration d'une carte SIM programable et configuration d'une APN sur un téléphone
+* [Configuration](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Programmation-de-la-carte-SIM) d'une carte SIM programable et configuration d'une APN sur un téléphone
