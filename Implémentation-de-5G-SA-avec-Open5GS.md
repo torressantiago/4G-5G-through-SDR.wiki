@@ -276,7 +276,26 @@ Enfin, on configure UE1.
        sd: 1
 ```
 # 4. Insertion des utilisateurs dans MongoDB
-**TODO**
+Pour lancer l'interface web, nous devons compiler le site et le déployer localement. D'abord en se servant de *curl*, on télécharge nodejs qui se chargera de gérer le site. Cette partie n'a besoin que de se faire une fois, puis les suivantes nous aurons juste à déployer l'application web.
+```bash
+cd ~
+sudo apt install curl
+curl -fsSL https://deb.nodesource.com/setup_14.x | sudo -E bash -
+sudo apt install nodejs
+cd open5gs/webui
+npm ci --no-optional
+```
+Le Web UI se lance avec un script npm.
+```bash
+npm run dev
+```
+
+Une fois lancée l'application web, on peut y accéder à travers du navigateur web avec l'adresse ` http://localhost:3000` où l'utilisateur est *admin* et le mot de passe est *1432*.
+![](https://i.imgur.com/X7Zem6S.png)
+
+Une fois dans l'interface complète, il suffit de rajouter un utilisateur avec les données respectives puis sauvegarder pour rentrer ces données dans la base de données.
+
+![](https://i.imgur.com/3nwIvth.png)
 
 # 5. Ajout de paramètres et exécution
 Avant de commencer l’exécution du logiciel, il est important de configurer le pare-feu de façon à que les VM puissent transmettre les paquets venant des UE vers internet.
