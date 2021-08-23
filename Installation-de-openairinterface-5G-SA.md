@@ -84,3 +84,65 @@ Le contenu sur comment récupérer les images d'OAI change constamment. Donc, la
 | SMF         | `Master`    | v1.1.0 |
 | NRF         | `Master`    | v1.1.0 |
 | SPGW-U-TINY | `Master`    | v1.1.2 |
+
+## Téléchargement des versions stables des images
+```bash
+git clone --branch v1.1.0 https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-fed.git
+cd oai-cn5g-fed
+$ git checkout -f v1.1.0
+
+# Synchroniser tous les modules git
+$ ./scripts/syncComponents.sh
+---------------------------------------------------------
+OAI-NRF    component branch : master
+OAI-AMF    component branch : master
+OAI-SMF    component branch : master
+OAI-SPGW-U component branch : master
+---------------------------------------------------------
+git submodule deinit --all --force
+git submodule init
+git submodule update
+
+```
+## Construction de l'AMF
+```bash
+$ docker build --target oai-amf --tag oai-amf:latest \
+               --file component/oai-amf/docker/Dockerfile.amf.ubuntu18 \
+               component/oai-amf
+
+$ docker image prune --force
+$ docker image ls
+oai-amf                 latest             f478bafd7a06        1 minute ago          279MB
+
+```
+
+## Construction du SMF
+```bash
+$ docker build --target oai-smf --tag oai-smf:latest \
+               --file component/oai-smf/docker/Dockerfile.smf.ubuntu18 \
+               component/oai-smf
+$ docker image prune --force
+$ docker image ls
+oai-smf                 latest             f478bafd7a06        1 minute ago          293MB
+
+```
+## Construction du NRF
+```bash
+$ docker build --target oai-nrf --tag oai-nrf:latest \
+               --file component/oai-nrf/docker/Dockerfile.nrf.ubuntu18 \
+               component/oai-nrf
+$ docker image prune --force
+$ docker image ls
+oai-nrf                 latest             04334b29e103        1 minute ago          247MB
+
+```
+## Construction de SPGW-U tiny
+```bash
+$ docker build --target oai-spgwu-tiny --tag oai-spgwu-tiny:latest \
+               --file component/oai-upf-equivalent/docker/Dockerfile.ubuntu18.04 \
+               component/oai-upf-equivalent
+$ docker image prune --force
+$ docker image ls
+oai-spgwu-tiny          latest             dec6311cef3b        1 minute ago          255MB
+
+```
