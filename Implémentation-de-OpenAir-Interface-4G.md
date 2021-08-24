@@ -218,7 +218,7 @@ cd ~/openairinterface5g/cmake_targets/lte_build_oai/build/
 nice -20 sudo -E ./lte-softmodem -O ../../../ci-scripts/conf_files/enb.band7.tm1.50PRB.usrpb210.conf
 ```
 ### 2.3. Le téléphone
-Après avoir inséré votre carte sim, ajoutez l’APN adéquat dans les paramètres du téléphone.
+Après avoir inséré votre carte sim, [ajoutez l’APN](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Programmation-de-la-carte-SIM) adéquat dans les paramètres du téléphone.
 Faites une recherche de réseaux mobiles et découvrez votre eNB.
 Vous pouvez vérifier la connexion de l'UE au eNodeB en regardant les trames s1ap sur wireshark du côté du EPC.
 
