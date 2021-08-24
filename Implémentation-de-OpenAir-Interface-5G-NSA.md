@@ -124,7 +124,8 @@ _Rappel :_ Pour une exécution correcte de la partie radio, il est impératif de
 ~/openairinterface5g/ci-scripts/conf_files/gnb.band78.tm1.fr1.106PRB.usrpb210.conf -E
 ```
 
-Une fois déployés réseau de cœur et réseau d'accès, l'UE devrait se connecter de la même façon que pour la partie 4G. 
+Une fois déployés réseau de cœur et réseau d'accès, l'UE devrait se connecter de la même façon que pour la [partie 4G](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Impl%C3%A9mentation-de-OpenAir-Interface-4G#23-le-t%C3%A9l%C3%A9phone). 
+
 
 ____
 _Bugs connus :_
