@@ -248,3 +248,12 @@ bash key_update.sh ~/key_update/hss.log 9b4edb1ddba5 208930000000007
 ```
 
 Une fois exécuté le script, les paramètres d'authentification sont mis à jour et le téléphone devrait à présent être capable de se connecter au réseau.
+
+# Le problème des certificats
+Un an suite à la première utilisation d'OpenAir Interface, les certificats qui permettent de déployer la MME expirent. Dans ce cas, il faut les mettre à jour pour résoudre ce problème.
+
+```bash
+cd EPC_REPO_PATH/openair-cn/SCRIPTS
+./check_hss_s6a_certificate /usr/local/etc/oai/freeDiameter/ hss.openair4G.eur
+./check_mme_s6a_certificate /usr/local/etc/oai/freeDiameter/ mme.openair4G.eur
+```
