@@ -26,7 +26,7 @@ uhd_usrp_probe
 Ceci devrait montrer les différentes informations du USRP. De plus, la complète configuration de UHD, les librairies qui permettent d'utiliser les USRP, devrait s'afficher. 
 
 ## 2. Configuration du réseau
-Les fichiers de configuration se trouvent sous `~./etc/srsran`. Pour cette occasion, trois fichiers seront modifiés:
+Les fichiers de configuration se trouvent sous `~./config/srsran`. Pour cette occasion, trois fichiers seront modifiés:
 * epc.conf
 * enb.conf
 * user_db.csv
