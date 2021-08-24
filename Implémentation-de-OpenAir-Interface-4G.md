@@ -24,12 +24,13 @@ Le réseau mobile LTE est découpé en 2 partie : le réseau d’accès (Radio A
 ### Sur l'EPC
 Copier coller le dossier oai/ (trouvable dans l’archive du TP) dans /usr/local/etc/
 ```bash
-sudo cp -r oai/ /usr/local/etc/
+git clone https://github.com/torressantiago/4G-5G-through-SDR.git
+sudo cp -r 4G-5G-through-SDR/OAI/TPN7/oai/ /usr/local/etc/
 ```
 ### Sur l'eNB
 Copier coller le fichier enb.band7.tm1.50PRB.usrpb210.conf (trouvable dans l’archive du TP) dans le dossier `~/openairinterface5g/ci-scripts/conf_files/`
 ```bash
-cp enb.band7.tm1.50PRB.usrpb210.conf ~/openairinterface5g/ci-scripts/conf_files/
+cp 4G-5G-through-SDR/OAI/TPN7/enb.band7.tm1.50PRB.usrpb210.conf ~/openairinterface5g/ci-scripts/conf_files/
 ```
 ### Description du réseau à mettre en place
 Le réseau à mettre en place est le suivant :
