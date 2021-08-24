@@ -10,6 +10,7 @@ Ce projet a pour but de montrer les différentes façons d'implémenter un rése
 
 # Aide
 - [OpenAir Interface](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Impl%C3%A9mentation-de-OpenAir-Interface-4G#synch-failure-error) -> Synch failure/Expired certificates
+- [UHD](https://kb.ettus.com/Building_and_Installing_the_USRP_Open-Source_Toolchain_(UHD_and_GNU_Radio)_on_Linux)
 
 # Tutoriels
 * [Configuration](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Programmation-de-la-carte-SIM) d'une carte SIM programable et configuration d'une APN sur un téléphone
