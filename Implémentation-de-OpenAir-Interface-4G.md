@@ -222,4 +222,29 @@ Après avoir inséré votre carte sim, ajoutez l’APN adéquat dans les paramè
 Faites une recherche de réseaux mobiles et découvrez votre eNB.
 Vous pouvez vérifier la connexion de l'UE au eNodeB en regardant les trames s1ap sur wireshark du côté du EPC.
 
-# TODO: Fix if key is not updated
+____
+# Synch failure error
+Le réseau de cœur d'OpenAir Interface présente encore des défauts même s'il s'agit du projet le plus grand open source en termes de réseaux mobiles. Un des plus grands défauts est la mise à jour du SQN. En termes générales, pour s'authentifier, comme pour un hash traditionnel, le téléphone doit transmettre un secret avec sa clé publique de façon à qu'une fois déchiffré, le réseau de cœur sache que c'est bien celui qu'il dit être. Cependant, le réseau de cœur, dans certaines situations ne met pas à jour cette clé en fonction de sa clé privée actuelle et donc ne permet pas l'accès au téléphone dans son réseau. Pour résoudre ce problème nous pouvons utiliser le script `key_update.sh` présent dans ce répertoire qui met à jour automatiquement les paramètres d'authentification.
+
+**Recommandation : ** Pour que `key_update.sh` marche, il faut penser à capturer l’échange s1ap entre le réseau et le téléphone avec *wireshark* ainsi que de capturer un log de la sortie de la hss.
+```bash
+sudo oai_hss -j /usr/local/etc/oai/hss_rel14.json| tee hss.log
+```
+
+L'exemple suivant montre un exemple d'utilisation du script.
+```bash
+git clone https://github.com/torressantiago/4G-5G-through-SDR.git
+cd 4G-5G-through-SDR/key_update
+```
+
+Une fois placés dans le répertoire correct, il faut trouver sur *wireshark* le SQN_ms xor AK qui correspond à la première réponse d'authentification échouée. Il est recomandé de filtrer les paquets `s1ap` puis de lancer la recherche avancée pour chercher `sqn_ms` avec `Edit->Find Packet`.
+
+![](https://i.imgur.com/Lfvmfjs.png)
+
+On procède à copier le résultat du xor pour le fournir au script. À nouveau dans le terminal, nous exécutons le script.
+```bash
+# key_update.sh <path du hss.log> <Resultat du sqn_ms xor ak> <IMSI du téléphone>
+bash key_update.sh ~/key_update/hss.log 9b4edb1ddba5 208930000000007
+```
+
+Une fois exécuté le script, les paramètres d'authentification sont mis à jour et le téléphone devrait à présent être capable de se connecter au réseau.
