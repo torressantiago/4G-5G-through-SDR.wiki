@@ -1,4 +1,4 @@
-Le projet OpenAir Interface travaille simultanément entre le développement d'un réseau 5G Open Source et l'amélioration de leur, déjà existant, réseau LTE. Dans cette note d'application nous verrons comment installer leur réseau de cœur pour pouvoir l'utiliser par la suite ici (missing link). 
+Le projet OpenAir Interface travaille simultanément entre le développement d'un réseau 5G Open Source et l'amélioration de leur, déjà existant, réseau LTE. Dans cette note d'application nous verrons comment installer leur réseau de cœur pour pouvoir l'utiliser par la suite [ici](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Impl%C3%A9mentation-de-5G-SA-avec-OpenAir-Interface). 
 
 # Installation des prérequis
 Pour bien aboutir l'installation des images qui constituent le réseau de cœur 5G d'OpenAir Interface (OAI), il faut d'abord télécharger et configurer Docker. Ensuite, nous installerons la dernière version de wireshark qui n'est pas disponible sous le répertoire traditionnel qui figure su apt. 
