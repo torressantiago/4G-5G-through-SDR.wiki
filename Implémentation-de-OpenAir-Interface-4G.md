@@ -214,9 +214,9 @@ ____
 #### Execution du eNodeB
 Brancher les antennes aux ports RX1_L et TX1_1 de l'USRP et celle-ci à un port USB v3 de l'ENB. 
 ```bash
-cd ~/openairinterface5g/cmake_targets/lte_build_oai/build/
+cd ~/openairinterface5g/cmake_targets/ran_build/build/
 # (le Nice n'est pas obligatoire)
-nice -20 sudo -E ./lte-softmodem -O ../../../ci-scripts/conf_files/enb.band7.tm1.50PRB.usrpb210.conf
+nice -20 sudo -E ./nr-softmodem -O ../../../ci-scripts/conf_files/enb.band7.tm1.50PRB.usrpb210.conf
 ```
 ### 2.3. Le téléphone
 Après avoir inséré votre carte sim, [ajoutez l’APN](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Programmation-de-la-carte-SIM) adéquat dans les paramètres du téléphone.
