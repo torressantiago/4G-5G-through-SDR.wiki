@@ -14,3 +14,9 @@ Ce projet a pour but de montrer les différentes façons d'implémenter un rése
 
 # Tutoriels
 * [Configuration](https://github.com/torressantiago/4G-5G-through-SDR/wiki/Programmation-de-la-carte-SIM) d'une carte SIM programable et configuration d'une APN sur un téléphone
+
+# Documentation des projets utilisés
+* [srsRAN](https://docs.srsran.com/en/latest/usermanuals/source/index.html)
+* [open5GS](https://open5gs.org/open5gs/docs/)
+* [OpenAir Interface 5G NSA](https://gitlab.eurecom.fr/oai/openairinterface5g/-/wikis/home)
+* [OpenAir Interface 5G SA]()
